@@ -109,7 +109,7 @@ CPU target                  80%
 
 ### 🔄 Jenkins CI/CD
 
-Jenkins runs inside the `jenkins` namespace and uses a declarative `Jenkinsfile` for pipeline execution, health verification, endpoint checks, and deployment workflow / rolling updates.
+Jenkins runs inside the `jenkins` namespace and uses a declarative `Jenkinsfile` for pipeline execution — a storefront health check (`curl` against the Boutique NodePort) followed by a deploy notification.
 
 ### 📊 Full-Stack Observability
 
